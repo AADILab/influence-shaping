@@ -15,8 +15,7 @@ python tools/plot/single_comparison.py /nfs/stak/users/gonzaeve/influence-shapin
 python tools/plot/single_comparison.py /nfs/stak/users/gonzaeve/influence-shaping/results/2025_10_17/alpha/36_fix_sweep/2x2 --title "" -o /nfs/stak/users/gonzaeve/influence-shaping/outfigs/2025_10_17/alpha/36_fix_sweep/2x2/comparison.phd.pdf --ylim 0 3.25 --ylabel "POIs Captured" --window_size 50 --fitness-colors --legend-order acm-telo
 ```
 ```
-python tools/plot/single_comparison.py /nfs/stak/users/gonzaeve/influence-shaping/results/2025_10_17/alpha/36_fix_sweep/3x3 --title "" -o /nfs/stak/users/gonzaeve/influence-
-shaping/outfigs/2025_10_17/alpha/36_fix_sweep/3x3/comparison.phd.pdf --ylim 0 6 --ylabel "POIs Captured" --window_size 50 --fitness-colors --legend-order acm-telo
+python tools/plot/single_comparison.py /nfs/stak/users/gonzaeve/influence-shaping/results/2025_10_17/alpha/36_fix_sweep/3x3 --title "" -o /nfs/stak/users/gonzaeve/influence-shaping/outfigs/2025_10_17/alpha/36_fix_sweep/3x3/comparison.phd.pdf --ylim 0 6 --ylabel "POIs Captured" --window_size 50 --fitness-colors --legend-order acm-telo
 ```
 ```
 python tools/plot/single_comparison.py /nfs/stak/users/gonzaeve/influence-shaping/results/2025_10_17/alpha/36_fix_sweep/4x4 --title "" -o /nfs/stak/users/gonzaeve/influence-shaping/outfigs/2025_10_17/alpha/36_fix_sweep/4x4/comparison.phd.pdf --ylim 0 9.25 --ylabel "POIs Captured" --window_size 50 --fitness-colors --legend-order acm-telo
