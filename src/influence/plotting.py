@@ -26,12 +26,14 @@ plt.rcParams.update({
     "text.usetex": True,
     "font.family": "serif",
     "font.serif": ["Computer Modern Roman"],
+    "text.latex.preamble": r"\usepackage{lmodern}",
     "font.size": 14,           # Base font size
     "axes.labelsize": 16,      # x and y labels
     "axes.titlesize": 18,      # Title
     "xtick.labelsize": 14,     # x tick labels
     "ytick.labelsize": 14,     # y tick labels
     "legend.fontsize": 14,     # Legend
+    "legend.framealpha": 0.95, # Legend background opacity (default is 0.8)
     "figure.figsize": (6,4.5)    # Figure size
 })
 
@@ -66,7 +68,7 @@ COMPARISON_MARKER_SIZE_MAP = {
     'o': 15,
     'D': 10,
     'P': 15,
-    'X': 12,
+    'X': 10,
     'v': 10,
     '*': 14,
     'd': 10,
@@ -203,7 +205,7 @@ def _get_adaptive_marker(n: int):
     """Return the matplotlib marker for adaptive window size N=n.
     N=1 -> circle, N=2 -> tri_up, N>=3 -> regular polygon with N sides."""
     if n == 1:
-        return 'o'
+        return 'X'
     if n == 2:
         return 'P'
     return (n, 0, 0)
@@ -933,7 +935,7 @@ def add_stat_learning_curve(
         gens, avg = line_plot_args.get_pts(gens, avg)
         low_err = line_plot_args.get_ys(low_err)
         upp_err = line_plot_args.get_ys(upp_err)
-        # print('stats for ', trials_dir, ' | avg[1,000]: ', avg[1000], ' | avg[-1]: ', avg[-1])
+        print('stats for ', trials_dir, ' | avg[1,000]: ', avg[1000], ' | avg[-1]: ', avg[-1])
 
         # Compute marker spacing
         markevery=compute_markevery(marker_spacing=0.1, num_pts=len(gens))
@@ -1115,6 +1117,35 @@ def sort_legend(ax, legend_order):
         # Define desired order
         desired_order = [
             'D-Indirect-Window-N4-n0',
+            'D-Indirect-Window-N1-n0',
+            'D-Indirect-Traj-Local',
+            'D-Indirect-Traj',
+            'Global',
+            'D-Indirect-Timestep',
+            'D-Indirect-Window-N0-n0',
+            'Difference'
+        ]
+
+    elif legend_order == 'oceans':
+        # Define label name mapping
+        label_name_map = {
+            'D-Indirect-Timestep': r'Dynamic',
+            'D-Indirect-Traj': r'Static',
+            'D-Indirect-Traj-Local': r'Static',
+            'Global': r'Global',
+            'Difference': r'Difference',
+            'D-Indirect-Window-N0-n0': r'Dynamic',
+            'D-Indirect-Window-N1-n0': r'Adaptive, $N=1$',
+            'D-Indirect-Window-N2-n0': r'Adaptive, $N=2$',
+            'D-Indirect-Window-N3-n0': r'Adaptive, $N=3$',
+            'D-Indirect-Window-N4-n0': r'Adaptive',
+        }
+
+        # Define desired order
+        desired_order = [
+            'D-Indirect-Window-N4-n0',
+            'D-Indirect-Window-N3-n0',
+            'D-Indirect-Window-N2-n0',
             'D-Indirect-Window-N1-n0',
             'D-Indirect-Traj-Local',
             'D-Indirect-Traj',
