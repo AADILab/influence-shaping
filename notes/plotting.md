@@ -79,10 +79,15 @@ python tools/plot/single_joint_trajectory.py /nfs/stak/users/gonzaeve/influence-
 ```
 
 ### 16 rovers, 16 drones, 16 POIs. Joint Trajectory. Generation 1000
+
+Plot without grid lines.
 ```
 python tools/plot/single_joint_trajectory.py /nfs/stak/users/gonzaeve/influence-shaping/results/2025_10_17/alpha/36_fix_sweep/4x4/D-Indirect-Timestep/trial_44/gen_1000/test/team_0_joint_traj.csv --xlim 50 150 --ylim 0 100 --xlabel "X Position" --ylabel "Y Position" --no-grid --xticks 50 150 --yticks 0 100 --dpi 1000 --use-image --fig 4 4 --axes-position 0.2 0.15 0.75 0.75 --output outfigs/2025_10_17/alpha/36_fix_sweep/4x4/D-Indirect-Timestep/trial_44/gen_1000/test/team_0_joint_traj.svg
 ```
 
+Plot with grid lines.
+Modify tick placement.
+Save to team_0_joint_traj_2.svg rather than team_0_joint_traj.svg.
 ```
 python tools/plot/single_joint_trajectory.py /nfs/stak/users/gonzaeve/influence-shaping/results/2025_10_17/alpha/36_fix_sweep/4x4/D-Indirect-Timestep/trial_44/gen_1000/test/team_0_joint_traj.csv --xlim 50 150 --ylim 0 100 --xlabel "X Position" --ylabel "Y Position" --xticks 50 75 100 125 150 --yticks 0 25 50 75 100 --dpi 1000 --use-image --fig 4 4 --axes-position 0.2 0.15 0.75 0.75 --output outfigs/2025_10_17/alpha/36_fix_sweep/4x4/D-Indirect-Timestep/trial_44/gen_1000/test/team_0_joint_traj_2.svg
 ```
@@ -91,6 +96,27 @@ python tools/plot/single_joint_trajectory.py /nfs/stak/users/gonzaeve/influence-
 ```
 python tools/plot/single_joint_trajectory.py /nfs/stak/users/gonzaeve/influence-shaping/results/2025_10_17/alpha/41_4uavhallway/D-Indirect-Timestep/trial_2/gen_5000/test/team_0_joint_traj.csv --output outfigs/2025_10_17/alpha/41_4uavhallway/D-Indirect-Timestep/trial_2/gen_5000/test/team_0_joint_traj_edit.svg --use-image --dpi 1000 --yticks 0 20 --xticks 0 20 40 60 80 --xlabel "X Position" --ylabel "Y Position" --figsize 6 2 --axes-position 0.1 0.25 0.85 0.7 --xlim -1 81 --ylim
 -1 21
+```
+
+# GECCO Dynamic Influence Paper
+
+The styling on these plots will look different than in the paper, but the data is the same. There were also some joint trajectories in the paper, but I don't know which trajectories were plotted.
+
+## Performance Curves
+
+### 1x1 (1 rover, 1 drone, 1 POI)
+```
+python tools/plot/single_comparison.py /Users/ever/influence-shaping/results/2025_01_05/yabby/31_more_circles/1x1 --fitness-colors --window 50 --output outfigs/2025_01_05/yabby/31_more_circles/1x1/comparison.png
+```
+
+### 2x2 (4 rovers, 4 drones, 4 POIs)
+```
+python tools/plot/single_comparison.py /Users/ever/influence-shaping/results/2025_01_05/yabby/31_more_circles/2x2 --fitness-colors --window 50 --ylim 0 2.5 --output outfigs/2025_01_05/yabby/31_more_circles/2x2/comparison.png
+```
+
+### 3x3 (9 rovers, 9 drones, 9 POIs)
+```
+python tools/plot/single_comparison.py /Users/ever/influence-shaping/results/2025_01_05/yabby/31_more_circles/3x3 --fitness-colors --window 50 --ylim 0 5 --output outfigs/2025_01_05/yabby/31_more_circles/3x3/comparison.png
 ```
 
 # OCEANS Paper
