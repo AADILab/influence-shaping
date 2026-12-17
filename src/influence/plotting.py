@@ -273,6 +273,14 @@ _BAR_ORDERS = {
     ],
 }
 
+def list_dirs_visible(directory: Union[str, Path]) -> List[str]:
+    """Return directory entries whose names do not start with a dot."""
+    return [
+        name
+        for name in os.listdir(directory)
+        if not name.startswith('.')
+    ]
+
 def apply_bar_order(methods: List[str], bar_order: Optional[str]) -> List[str]:
     if bar_order is None:
         return methods
@@ -897,7 +905,7 @@ def add_stat_learning_curve(
         marker = COMPARISON_MARKER_MAP.get(color, None)
 
     # Get the directories of trials
-    dirs = [trials_dir/dir for dir in os.listdir(trials_dir) if 'trial_' in dir]
+    dirs = [trials_dir/dir for dir in list_dirs_visible(trials_dir) if 'trial_' in dir]
 
     # Sort directories by trial number
     dirs.sort(key=lambda x: int(str(x).split('_')[-1]))
@@ -1201,7 +1209,7 @@ def generate_comparison_plot(
     ax.set_axisbelow(True)
 
     # Get the parent dirs of trials
-    dirs = [experiment_dir/dir for dir in os.listdir(experiment_dir)]
+    dirs = [experiment_dir/dir for dir in list_dirs_visible(experiment_dir)]
 
     # If we are using the fitness color set, then sort the methods so order is always consistent
     sorted_dirs = sort_fitness_path_list(dirs)
@@ -1295,7 +1303,7 @@ def get_bar_snapshot(
         generation: Optional[int],
         line_plot_args: LinePlotArgs
     ) -> Tuple[Optional[float], Optional[float]]:
-    dirs = [trials_dir/dir for dir in os.listdir(trials_dir) if 'trial_' in dir]
+    dirs = [trials_dir/dir for dir in list_dirs_visible(trials_dir) if 'trial_' in dir]
     if not dirs:
         return None, None
     dirs.sort(key=lambda x: int(str(x).split('_')[-1]))
@@ -1336,7 +1344,7 @@ def generate_bar_comparison_plot(
     ax.grid(True, color='white', linewidth=1.0, axis='y')
     ax.set_axisbelow(True)
 
-    dirs = [experiment_dir/dir for dir in os.listdir(experiment_dir)]
+    dirs = [experiment_dir/dir for dir in list_dirs_visible(experiment_dir)]
     sorted_dirs = sort_fitness_path_list(dirs)
 
     config = load_config(sorted_dirs[0] / 'config.yaml')
@@ -1963,7 +1971,7 @@ def get_gens_to_target(
     Returns None for first_gen if the target is never reached.
     """
     dirs = sorted(
-        [trials_dir/d for d in os.listdir(trials_dir) if 'trial_' in d],
+        [trials_dir/d for d in list_dirs_visible(trials_dir) if 'trial_' in d],
         key=lambda x: int(str(x).split('_')[-1])
     )
     if not dirs:
