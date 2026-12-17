@@ -145,33 +145,33 @@ python tools/plot/single_comparison.py /nfs/stak/users/gonzaeve/influence-shapin
 
 1 rover, 3 drones, 1 POI
 ```
-clear && python tools/plot/single_bar_comparison.py /nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/15_single_lane/1_poi -o /nfs/stak/users/gonzaeve/influence-shaping/outfigs/2026_05_06/15_single_lane/1_poi/bar.pdf --window 500 --ylabel "POIs Captured" --yticks 0 0.5 1.0 --axes-position 0.1 0.3 0.89 0.57 --fitness-colors --figsize 8 6 --labelmap jaamas-all --xtick-rotation 60 --grouping jaamas-split --dpi 300 --ylim 0 1.1 --showbest --generation 2500
+python tools/plot/single_bar_comparison.py /nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/15_single_lane/1_poi -o /nfs/stak/users/gonzaeve/influence-shaping/outfigs/2026_05_06/15_single_lane/1_poi/bar.pdf --window 500 --ylabel "POIs Captured" --yticks 0 0.5 1.0 --axes-position 0.1 0.3 0.89 0.57 --fitness-colors --figsize 8 6 --labelmap jaamas-all --xtick-rotation 60 --grouping jaamas-split --dpi 300 --ylim 0 1.1 --showbest --generation 2500
 ```
 
 1 rover, 6 drones, 2 POIs
 ```
-clear && python tools/plot/single_bar_comparison.py /nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/15_single_lane/2_pois/ -o /nfs/stak/users/gonzaeve/influence-shaping/outfigs/2026_05_06/15_single_lane/2_pois/bar.pdf --window 500 --ylabel "POIs Captured" --yticks 0 0.5 1.0 1.5 2.0 --axes-position 0.1 0.3 0.89 0.57 --fitness-colors --figsize 8 6 --labelmap jaamas-all --xtick-rotation 60 --grouping jaamas-split --dpi 300 --ylim 0 2.2 --showbest --generation 20000
+python tools/plot/single_bar_comparison.py /nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/15_single_lane/2_pois/ -o /nfs/stak/users/gonzaeve/influence-shaping/outfigs/2026_05_06/15_single_lane/2_pois/bar.pdf --window 500 --ylabel "POIs Captured" --yticks 0 0.5 1.0 1.5 2.0 --axes-position 0.1 0.3 0.89 0.57 --fitness-colors --figsize 8 6 --labelmap jaamas-all --xtick-rotation 60 --grouping jaamas-split --dpi 300 --ylim 0 2.2 --showbest --generation 20000
 ```
 
 1 rover, 9 drones, 3 POIs
 ```
-clear && python tools/plot/single_bar_comparison.py /nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/15_single_lane/3_pois/ -o /nfs/stak/users/gonzaeve/influence-shaping/outfigs/2026_05_06/15_single_lane/3_pois/bar.pdf --window 500 --ylabel "POIs Captured" --yticks 0 0.5 1.0 1.5 2.0 2.5 3.0 --axes-position 0.1 0.3 0.89 0.57 --fitness-colors --figsize 8 6 --labelmap jaamas-all --xtick-rotation 60 --grouping jaamas-split --dpi 300 --ylim 0 3.3 --showbest --generation 50000
+python tools/plot/single_bar_comparison.py /nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/15_single_lane/3_pois/ -o /nfs/stak/users/gonzaeve/influence-shaping/outfigs/2026_05_06/15_single_lane/3_pois/bar.pdf --window 500 --ylabel "POIs Captured" --yticks 0 0.5 1.0 1.5 2.0 2.5 3.0 --axes-position 0.1 0.3 0.89 0.57 --fitness-colors --figsize 8 6 --labelmap jaamas-all --xtick-rotation 60 --grouping jaamas-split --dpi 300 --ylim 0 3.3 --showbest --generation 50000
 ```
 
 ### 2 Lanes
 4 POIs (2 rovers), initial attempt
 ```
-clear && python tools/plot/single_bar_comparison.py /nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/11_2_lanes/2_pois_per_lane/ -o /nfs/stak/users/gonzaeve/influence-shaping/outfigs/2026_05_06/11_2_lanes/2_pois_per_lane/bar.png --window 500 --ylabel "POIs Captured" --yticks 0 0.5 1.0 1.5 2.0 2.5 3.0 3.5 4.0 --axes-position 0.1 0.3 0.89 0.57 --fitness-colors --figsize 8 6 --labelmap jaamas-all --xtick-rotation 60 --grouping jaamas-split --dpi 300 --ylim 0 4.4 --showbest --generation 5000
+python tools/plot/single_bar_comparison.py /nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/11_2_lanes/2_pois_per_lane/ -o /nfs/stak/users/gonzaeve/influence-shaping/outfigs/2026_05_06/11_2_lanes/2_pois_per_lane/bar.png --window 500 --ylabel "POIs Captured" --yticks 0 0.5 1.0 1.5 2.0 2.5 3.0 3.5 4.0 --axes-position 0.1 0.3 0.89 0.57 --fitness-colors --figsize 8 6 --labelmap jaamas-all --xtick-rotation 60 --grouping jaamas-split --dpi 300 --ylim 0 4.4 --showbest --generation 5000
 ```
 
 4 POIs (2 rovers), 0pt spacing
 ```
-clear && python tools/plot/single_bar_comparison.py /nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/16_double_lane/0_spacing/ -o /nfs/stak/users/gonzaeve/influence-shaping/outfigs/2026_05_06/16_double_lane/0_spacing/bar.pdf --window 500 --ylabel "POIs Captured" --yticks 0 0.5 1.0 1.5 2.0 2.5 3.0 3.5 4.0 --axes-position 0.1 0.3 0.89 0.57 --fitness-colors --figsize 8 6 --labelmap jaamas-all --xtick-rotation 60 --grouping jaamas-split --dpi 300 --ylim 0 4.4 --showbest --generation 50000
+python tools/plot/single_bar_comparison.py /nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/16_double_lane/0_spacing/ -o /nfs/stak/users/gonzaeve/influence-shaping/outfigs/2026_05_06/16_double_lane/0_spacing/bar.pdf --window 500 --ylabel "POIs Captured" --yticks 0 0.5 1.0 1.5 2.0 2.5 3.0 3.5 4.0 --axes-position 0.1 0.3 0.89 0.57 --fitness-colors --figsize 8 6 --labelmap jaamas-all --xtick-rotation 60 --grouping jaamas-split --dpi 300 --ylim 0 4.4 --showbest --generation 50000
 ```
 
 4 POIs (2 rovers), 10pt spacing
 ```
-clear && python tools/plot/single_bar_comparison.py /nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/16_double_lane/10_spacing/ -o /nfs/stak/users/gonzaeve/influence-shaping/outfigs/2026_05_06/16_double_lane/10_spacing/bar.pdf --window 500 --ylabel "POIs Captured" --yticks 0 0.5 1.0 1.5 2.0 2.5 3.0 3.5 4.0 --axes-position 0.1 0.3 0.89 0.57 --fitness-colors --figsize 8 6 --labelmap jaamas-all --xtick-rotation 60 --grouping jaamas-split --dpi 300 --ylim 0 4.4 --showbest --generation 50000
+python tools/plot/single_bar_comparison.py /nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/16_double_lane/10_spacing/ -o /nfs/stak/users/gonzaeve/influence-shaping/outfigs/2026_05_06/16_double_lane/10_spacing/bar.pdf --window 500 --ylabel "POIs Captured" --yticks 0 0.5 1.0 1.5 2.0 2.5 3.0 3.5 4.0 --axes-position 0.1 0.3 0.89 0.57 --fitness-colors --figsize 8 6 --labelmap jaamas-all --xtick-rotation 60 --grouping jaamas-split --dpi 300 --ylim 0 4.4 --showbest --generation 50000
 ```
 
 ## Comparison of Convergence Based on Generations
@@ -263,6 +263,12 @@ python tools/plot/single_joint_trajectory.py /nfs/stak/users/gonzaeve/influence-
 ### 1 rover, 4 drones, 1 POI
 ```
 python tools/plot/single_joint_trajectory.py /nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/13_5x5_tmp/gap_size_3/D-Indirect-Window-N3-n0/trial_1/gen_20000/test/team_0_joint_traj.csv -o /nfs/stak/users/gonzaeve/influence-shaping/outfigs/2026_05_06/13_5x5_tmp/gap_size_3/D-Indirect-Window-N3-n0/trial_1/gen_20000/test/team_0_joint_traj.svg --ind --figsize 6 2.5 --rover-observation-radius --ylabel "Y Position" --xlabel "X Position" --ylim -5 25 --xlim -5 85 --axes-position 0.1 0.1 0.7 0.8
+```
+
+## Extras / Work-In-Progress
+This isn't in the paper (at least not yet), but it is worth digging deeper into.
+```
+python tools/plot/comparisons.py /nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/18_double_lane_extended --fitness-colors
 ```
 
 # PhD Presentation

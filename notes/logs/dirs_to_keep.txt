@@ -7,8 +7,15 @@
 /nfs/stak/users/gonzaeve/influence-shaping/results/2025_10_17/alpha/43_4uavhallway_times_2uavs
 /nfs/stak/users/gonzaeve/influence-shaping/results/2025_10_17/alpha/45_editing_ablation_study_figures/2x2
 /nfs/stak/users/gonzaeve/influence-shaping/results/2025_10_17/alpha/45_editing_ablation_study_figures/hallway_1
+/nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/11_2_lanes/2_pois_per_lane
 /nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/13_5x5_tmp
+/nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/15_single_lane/1_poi
+/nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/15_single_lane/2_pois
+/nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/15_single_lane/3_pois
+/nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/16_double_lane/0_spacing
+/nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/16_double_lane/10_spacing
 /nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/17_jaamas_edits/double_chain
 /nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/17_jaamas_edits/single_chain
+/nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/18_double_lane_extended
 /nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/20_oceans_v1/double_lane
 /nfs/stak/users/gonzaeve/influence-shaping/results/2026_05_06/20_oceans_v1/single_lane_2_pois
